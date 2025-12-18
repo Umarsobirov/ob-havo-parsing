@@ -1,0 +1,674 @@
+[
+  {
+    "city": "Tashkent",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:19.864956Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "-1 °C",
+    "condition": "0 °C",
+    "temperature": "-2 °C",
+    "scraped_at": "2025-12-18T06:25:19.865152Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "Heavy snow. Overcast.",
+    "condition": "Moderate snow. Overcast.",
+    "temperature": "Light fog.",
+    "scraped_at": "2025-12-18T06:25:19.865186Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "-4 °C",
+    "condition": "-4 °C",
+    "temperature": "-2 °C",
+    "scraped_at": "2025-12-18T06:25:19.865212Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "7 km/h",
+    "condition": "9 km/h",
+    "temperature": "3 km/h",
+    "scraped_at": "2025-12-18T06:25:19.865248Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "W↑",
+    "condition": "W↑",
+    "temperature": "SW↑",
+    "scraped_at": "2025-12-18T06:25:19.865280Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "84%",
+    "condition": "59%",
+    "temperature": "77%",
+    "scraped_at": "2025-12-18T06:25:19.865309Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "-3 °C",
+    "condition": "-7 °C",
+    "temperature": "-6 °C",
+    "scraped_at": "2025-12-18T06:25:19.865338Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "0 km",
+    "condition": "0 km",
+    "temperature": "5 km",
+    "scraped_at": "2025-12-18T06:25:19.865363Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "31%",
+    "condition": "24%",
+    "temperature": "2%",
+    "scraped_at": "2025-12-18T06:25:19.865386Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:19.865411Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Tashkent",
+    "time": "70.6  mm",
+    "condition": "40.2  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:19.865433Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/tashkent"
+  },
+  {
+    "city": "Samarkand",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:22.645414Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "2 °C",
+    "condition": "4 °C",
+    "temperature": "2 °C",
+    "scraped_at": "2025-12-18T06:25:22.645463Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "Rain. Overcast.",
+    "condition": "Rain showers. Overcast.",
+    "temperature": "Overcast.",
+    "scraped_at": "2025-12-18T06:25:22.645491Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "1 °C",
+    "condition": "4 °C",
+    "temperature": "0 °C",
+    "scraped_at": "2025-12-18T06:25:22.645517Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "5 km/h",
+    "condition": "4 km/h",
+    "temperature": "5 km/h",
+    "scraped_at": "2025-12-18T06:25:22.645550Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "S↑",
+    "condition": "ENE↑",
+    "temperature": "ENE↑",
+    "scraped_at": "2025-12-18T06:25:22.645584Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "84%",
+    "condition": "70%",
+    "temperature": "78%",
+    "scraped_at": "2025-12-18T06:25:22.645610Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "0 °C",
+    "condition": "-1 °C",
+    "temperature": "-2 °C",
+    "scraped_at": "2025-12-18T06:25:22.645642Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "2 km",
+    "condition": "0 km",
+    "temperature": "0 km",
+    "scraped_at": "2025-12-18T06:25:22.645666Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "36%",
+    "condition": "15%",
+    "temperature": "1%",
+    "scraped_at": "2025-12-18T06:25:22.645693Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "9.5  mm",
+    "condition": "1.6  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:22.645717Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Samarkand",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:22.645744Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/samarkand"
+  },
+  {
+    "city": "Bukhara",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:26.933118Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "-2 °C",
+    "condition": "2 °C",
+    "temperature": "-1 °C",
+    "scraped_at": "2025-12-18T06:25:26.933162Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "Moderate snow. Overcast.",
+    "condition": "Overcast.",
+    "temperature": "Overcast.",
+    "scraped_at": "2025-12-18T06:25:26.933194Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "-9 °C",
+    "condition": "-2 °C",
+    "temperature": "-5 °C",
+    "scraped_at": "2025-12-18T06:25:26.933222Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "25 km/h",
+    "condition": "20 km/h",
+    "temperature": "12 km/h",
+    "scraped_at": "2025-12-18T06:25:26.933245Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "N↑",
+    "condition": "N↑",
+    "temperature": "N↑",
+    "scraped_at": "2025-12-18T06:25:26.933278Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "81%",
+    "condition": "52%",
+    "temperature": "81%",
+    "scraped_at": "2025-12-18T06:25:26.933302Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "-5 °C",
+    "condition": "-6 °C",
+    "temperature": "-4 °C",
+    "scraped_at": "2025-12-18T06:25:26.933326Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "3 km",
+    "condition": "10 km",
+    "temperature": "12 km",
+    "scraped_at": "2025-12-18T06:25:26.933353Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "22%",
+    "condition": "0%",
+    "temperature": "0%",
+    "scraped_at": "2025-12-18T06:25:26.933376Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:26.933399Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Bukhara",
+    "time": "34.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:26.933423Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/bukhara"
+  },
+  {
+    "city": "Andijan",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:29.817544Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "7 °C",
+    "condition": "5 °C",
+    "temperature": "3 °C",
+    "scraped_at": "2025-12-18T06:25:29.817582Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "Rain. Overcast.",
+    "condition": "Rain. Overcast.",
+    "temperature": "Rain. Overcast.",
+    "scraped_at": "2025-12-18T06:25:29.817622Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "5 °C",
+    "condition": "3 °C",
+    "temperature": "2 °C",
+    "scraped_at": "2025-12-18T06:25:29.817644Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "9 km/h",
+    "condition": "6 km/h",
+    "temperature": "6 km/h",
+    "scraped_at": "2025-12-18T06:25:29.817666Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "WNW↑",
+    "condition": "SW↑",
+    "temperature": "S↑",
+    "scraped_at": "2025-12-18T06:25:29.817694Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "83%",
+    "condition": "82%",
+    "temperature": "84%",
+    "scraped_at": "2025-12-18T06:25:29.817717Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "4 °C",
+    "condition": "2 °C",
+    "temperature": "1 °C",
+    "scraped_at": "2025-12-18T06:25:29.817738Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "5 km",
+    "condition": "5 km",
+    "temperature": "0 km",
+    "scraped_at": "2025-12-18T06:25:29.817760Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "25%",
+    "condition": "33%",
+    "temperature": "28%",
+    "scraped_at": "2025-12-18T06:25:29.817783Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "5.0  mm",
+    "condition": "8.1  mm",
+    "temperature": "5.9  mm",
+    "scraped_at": "2025-12-18T06:25:29.817804Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Andijan",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:29.817825Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/andijan"
+  },
+  {
+    "city": "Namangan",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:32.205307Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "6 °C",
+    "condition": "4 °C",
+    "temperature": "3 °C",
+    "scraped_at": "2025-12-18T06:25:32.205356Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "Rain. Overcast.",
+    "condition": "Rain. Overcast.",
+    "temperature": "Rain. Overcast.",
+    "scraped_at": "2025-12-18T06:25:32.205385Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "4 °C",
+    "condition": "2 °C",
+    "temperature": "1 °C",
+    "scraped_at": "2025-12-18T06:25:32.205411Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "10 km/h",
+    "condition": "7 km/h",
+    "temperature": "5 km/h",
+    "scraped_at": "2025-12-18T06:25:32.205436Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "WSW↑",
+    "condition": "SSW↑",
+    "temperature": "ESE↑",
+    "scraped_at": "2025-12-18T06:25:32.205469Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "84%",
+    "condition": "88%",
+    "temperature": "87%",
+    "scraped_at": "2025-12-18T06:25:32.205495Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "4 °C",
+    "condition": "2 °C",
+    "temperature": "1 °C",
+    "scraped_at": "2025-12-18T06:25:32.205520Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "5 km",
+    "condition": "6 km",
+    "temperature": "5 km",
+    "scraped_at": "2025-12-18T06:25:32.205544Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "81%",
+    "condition": "26%",
+    "temperature": "16%",
+    "scraped_at": "2025-12-18T06:25:32.205569Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "5.5  mm",
+    "condition": "1.5  mm",
+    "temperature": "1.6  mm",
+    "scraped_at": "2025-12-18T06:25:32.205599Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Namangan",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:32.205625Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/namangan"
+  },
+  {
+    "city": "Qarshi",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:35.925670Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "1 °C",
+    "condition": "2 °C",
+    "temperature": "1 °C",
+    "scraped_at": "2025-12-18T06:25:35.925715Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "Moderate snow. Overcast.",
+    "condition": "Light mixture of precip. Overcast.",
+    "temperature": "Overcast.",
+    "scraped_at": "2025-12-18T06:25:35.925743Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "-4 °C",
+    "condition": "-2 °C",
+    "temperature": "-1 °C",
+    "scraped_at": "2025-12-18T06:25:35.925783Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "26 km/h",
+    "condition": "18 km/h",
+    "temperature": "6 km/h",
+    "scraped_at": "2025-12-18T06:25:35.925830Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "SSW↑",
+    "condition": "SW↑",
+    "temperature": "SW↑",
+    "scraped_at": "2025-12-18T06:25:35.925865Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "85%",
+    "condition": "74%",
+    "temperature": "81%",
+    "scraped_at": "2025-12-18T06:25:35.925891Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "-1 °C",
+    "condition": "-2 °C",
+    "temperature": "-2 °C",
+    "scraped_at": "2025-12-18T06:25:35.925915Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "3 km",
+    "condition": "7 km",
+    "temperature": "9 km",
+    "scraped_at": "2025-12-18T06:25:35.925942Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "82%",
+    "condition": "0%",
+    "temperature": "5%",
+    "scraped_at": "2025-12-18T06:25:35.925967Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "2.4  mm",
+    "condition": "0.3  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:35.925992Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Qarshi",
+    "time": "22.0  mm",
+    "condition": "0.9  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:35.926018Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/qarshi"
+  },
+  {
+    "city": "Nukus",
+    "time": "",
+    "condition": "",
+    "temperature": "",
+    "scraped_at": "2025-12-18T06:25:38.614116Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "-9 °C",
+    "condition": "0 °C",
+    "temperature": "-4 °C",
+    "scraped_at": "2025-12-18T06:25:38.614174Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "Sunny.",
+    "condition": "Sunny.",
+    "temperature": "Cloudy.",
+    "scraped_at": "2025-12-18T06:25:38.614206Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "-12 °C",
+    "condition": "0 °C",
+    "temperature": "-7 °C",
+    "scraped_at": "2025-12-18T06:25:38.614234Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "6 km/h",
+    "condition": "1 km/h",
+    "temperature": "7 km/h",
+    "scraped_at": "2025-12-18T06:25:38.614261Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "NNE↑",
+    "condition": "S↑",
+    "temperature": "ESE↑",
+    "scraped_at": "2025-12-18T06:25:38.614298Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "97%",
+    "condition": "60%",
+    "temperature": "80%",
+    "scraped_at": "2025-12-18T06:25:38.614337Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "-9 °C",
+    "condition": "-7 °C",
+    "temperature": "-7 °C",
+    "scraped_at": "2025-12-18T06:25:38.614364Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "8 km",
+    "condition": "10 km",
+    "temperature": "12 km",
+    "scraped_at": "2025-12-18T06:25:38.614389Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "0%",
+    "condition": "0%",
+    "temperature": "0%",
+    "scraped_at": "2025-12-18T06:25:38.614414Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:38.614446Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  },
+  {
+    "city": "Nukus",
+    "time": "0.0  mm",
+    "condition": "0.0  mm",
+    "temperature": "0.0  mm",
+    "scraped_at": "2025-12-18T06:25:38.614478Z",
+    "source": "https://www.timeanddate.com/weather/uzbekistan/nukus"
+  }
+]
